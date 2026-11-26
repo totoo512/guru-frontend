@@ -1,21 +1,37 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { usePathname } from "next/navigation";
+import { useLocale, useTranslations } from "next-intl";
 import { Popover } from "antd";
 import { MoonOutlined, SunOutlined } from "@ant-design/icons";
-import { ASSETS as A, BASE } from "@/lib/paths";
+import { Link, usePathname } from "@/i18n/navigation";
+import LanguageSwitcher from "@/components/LanguageSwitcher";
+import { assetsFor } from "@/lib/paths";
 import type { useSiteTheme } from "@/lib/useSiteTheme";
 
-export default function SiteHeader({ theme, onDownload, home = false }: {
+type SiteHeaderProps = {
   theme: ReturnType<typeof useSiteTheme>;
-  onDownload: () => void;
+  onPrimary: () => void;
   home?: boolean;
-}) {
+  variant?: "personal" | "business";
+};
+
+export default function SiteHeader({
+  theme,
+  onPrimary,
+  home = false,
+  variant = "personal",
+}: SiteHeaderProps) {
+  const t = useTranslations("nav");
+  const tBrand = useTranslations("brand");
+  const A = assetsFor(useLocale());
   const [menuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
   const { mode, changeMode, themePanel } = theme;
-  const homeLink = (section: string) => home ? `#${section}` : `${BASE}/#${section}`;
+  const isBusiness = variant === "business";
+  const homeHref = (section: string) => (home ? `#${section}` : `/#${section}`);
+  const closeMenu = () => setMenuOpen(false);
+
   useEffect(() => {
     if (!menuOpen) return;
     const root = document.documentElement;
@@ -48,20 +64,111 @@ export default function SiteHeader({ theme, onDownload, home = false }: {
     };
   }, [menuOpen]);
 
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setMenuOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+
+  const secondaryHref = isBusiness ? "/" : "/business";
+  const secondaryLabel = isBusiness ? t("backConsumer") : t("business");
+  const barPrimaryLabel = isBusiness ? t("freeTrial") : t("downloadApp");
+  const panelPrimaryLabel = isBusiness ? t("freeTrialOpen") : t("downloadFree");
+
+  const runPrimary = () => {
+    closeMenu();
+    onPrimary();
+  };
+
   return (
-      <header className={`site-header ${menuOpen ? "is-menu-open" : ""}`}>
-        <div className="wrap nav-inner">
-          <a className="logo" href={homeLink("top")}><img src={`${A}guru-icon.png`} alt="咕噜口语" /><span>咕噜口语</span></a>
-          <nav id="site-navigation" aria-label="主导航" className={`nav-panel ${menuOpen ? "is-open" : ""}`}>
-            <ul className="nav-links" onClick={() => setMenuOpen(false)}>
-              <li className="dropdown"><a href={homeLink("top")} className="nav-link-dd">产品 <i className="nav-chevron" /></a><div className="dropdown-menu"><a href={homeLink("how")} className="dd-item"><span className="dd-ico">✦</span><span className="dd-text"><b>核心产品</b><small>场景学习 · AI 对话</small></span></a></div></li>
-              <li><a href={homeLink("how")}>如何开口</a></li><li><a href={homeLink("capabilities")}>核心功能</a></li><li><a href={homeLink("scenes")}>场景</a></li><li><a href={`${BASE}/news`} aria-current={/^\/news(?:\/|$)/.test(pathname) ? "page" : undefined}>资讯</a></li><li><a href={`${BASE}/about`} aria-current={pathname === "/about" ? "page" : undefined}>公司介绍</a></li><li><a href={homeLink("faq")}>FAQ</a></li>
-            </ul>
-            <div className="nav-actions nav-actions--panel"><button className="btn" onClick={() => { setMenuOpen(false); onDownload(); }}>免费下载APP</button></div>
-          </nav>
-          <div className="nav-actions nav-actions--bar"><div className="theme-switch"><Popover content={themePanel} trigger="click" placement="bottomRight" arrow={false} rootClassName="theme-popover"><button type="button" className="theme-btn" aria-label="切换主题色"><span className="theme-dot" /></button></Popover><button type="button" className={`theme-btn mode-btn ${mode === "dark" ? "is-dark" : ""}`} aria-label={mode === "dark" ? "切换到白天模式" : "切换到夜间模式"} onClick={(e) => changeMode(mode === "dark" ? "light" : "dark", e)}><SunOutlined className="mode-sun" /><MoonOutlined className="mode-moon" /></button></div><a className="btn nav-biz" href={`${BASE}/business`}>了解企业版</a><button className="btn btn-primary" onClick={() => { setMenuOpen(false); onDownload(); }}>下载 APP</button></div>
-          <button className="nav-toggle" aria-label={menuOpen ? "关闭菜单" : "打开菜单"} aria-expanded={menuOpen} aria-controls="site-navigation" onClick={() => setMenuOpen(!menuOpen)}><span className="nav-burger"><i/><i/><i/></span></button>
+    <header className={`site-header ${isBusiness ? "site-header--business" : ""} ${menuOpen ? "is-menu-open" : ""}`}>
+      <div className="wrap nav-inner">
+        <a className="logo" href={isBusiness ? "#top" : homeHref("top")} onClick={closeMenu}>
+          <img src={`${A}guru-icon.png`} alt={tBrand("name")} />
+          <span>{tBrand("name")}</span>
+          {isBusiness ? <small className="logo-badge">{t("businessBadge")}</small> : null}
+        </a>
+
+        <nav id="site-navigation" aria-label={t("mainNav")} className={`nav-panel ${menuOpen ? "is-open" : ""}`}>
+          <ul className="nav-links" onClick={closeMenu}>
+            {isBusiness ? (
+              <>
+                <li><a href="#top">{t("businessHome")}</a></li>
+                <li><a href="#platform">{t("platform")}</a></li>
+                <li><a href="#outcomes">{t("outcomes")}</a></li>
+                <li><a href="#service">{t("service")}</a></li>
+                <li><Link href="/news" aria-current={/^\/news(?:\/|$)/.test(pathname) ? "page" : undefined}>{t("news")}</Link></li>
+                <li><Link href="/about" aria-current={pathname === "/about" ? "page" : undefined}>{t("about")}</Link></li>
+                <li><a href="#faq">{t("faq")}</a></li>
+              </>
+            ) : (
+              <>
+                <li className="dropdown">
+                  <a href={homeHref("top")} className="nav-link-dd">{t("product")} <i className="nav-chevron" /></a>
+                  <div className="dropdown-menu">
+                    <a href={homeHref("how")} className="dd-item">
+                      <span className="dd-ico">✦</span>
+                      <span className="dd-text"><b>{t("productCore")}</b><small>{t("productCoreDesc")}</small></span>
+                    </a>
+                  </div>
+                </li>
+                <li><a href={homeHref("how")}>{t("how")}</a></li>
+                <li><a href={homeHref("capabilities")}>{t("capabilities")}</a></li>
+                <li><a href={homeHref("scenes")}>{t("scenes")}</a></li>
+                <li><Link href="/news" aria-current={/^\/news(?:\/|$)/.test(pathname) ? "page" : undefined}>{t("news")}</Link></li>
+                <li><Link href="/about" aria-current={pathname === "/about" ? "page" : undefined}>{t("about")}</Link></li>
+                <li><a href={homeHref("faq")}>{t("faq")}</a></li>
+              </>
+            )}
+          </ul>
+
+          <div className="nav-actions nav-actions--panel">
+            <LanguageSwitcher />
+            <Link className="btn" href={secondaryHref} onClick={closeMenu}>{secondaryLabel}</Link>
+            <button type="button" className="btn btn-primary" onClick={runPrimary}>{panelPrimaryLabel}</button>
+          </div>
+        </nav>
+
+        <div className="nav-actions nav-actions--bar">
+          <LanguageSwitcher className="lang-switch--bar" />
+          <div className="theme-switch">
+            <Popover content={themePanel} trigger="click" placement="bottomRight" arrow={false} rootClassName="theme-popover">
+              <button type="button" className="theme-btn" aria-label={t("switchTheme")}><span className="theme-dot" /></button>
+            </Popover>
+            <button
+              type="button"
+              className={`theme-btn mode-btn ${mode === "dark" ? "is-dark" : ""}`}
+              aria-label={mode === "dark" ? t("switchLight") : t("switchDark")}
+              onClick={(e) => changeMode(mode === "dark" ? "light" : "dark", e)}
+            >
+              <SunOutlined className="mode-sun" /><MoonOutlined className="mode-moon" />
+            </button>
+          </div>
+          <Link className="btn nav-biz" href={secondaryHref}>{secondaryLabel}</Link>
+          <button type="button" className="btn btn-primary" onClick={onPrimary}>{barPrimaryLabel}</button>
         </div>
-      </header>
+
+        <button
+          type="button"
+          className={`nav-toggle ${menuOpen ? "is-open" : ""}`}
+          aria-label={menuOpen ? t("closeMenu") : t("openMenu")}
+          aria-expanded={menuOpen}
+          aria-controls="site-navigation"
+          onClick={() => setMenuOpen((open) => !open)}
+        >
+          <span className="nav-burger" aria-hidden="true"><i /><i /><i /></span>
+        </button>
+      </div>
+
+      <button
+        type="button"
+        className={`nav-dismiss ${menuOpen ? "is-open" : ""}`}
+        aria-hidden={!menuOpen}
+        tabIndex={-1}
+        onClick={closeMenu}
+      />
+    </header>
   );
 }

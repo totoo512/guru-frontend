@@ -1,0 +1,930 @@
+{
+  "meta": {
+    "homeTitle": "SpeakGuru - Scenario-based AI English Speaking Coach",
+    "homeDescription": "SpeakGuru, your scenario-based AI English speaking coach.",
+    "aboutTitle": "About Us - Huo Ideas · SpeakGuru",
+    "aboutDescription": "Learn about Hangzhou Huo Ideas Technology and SpeakGuru, and how AI makes spoken English practice more natural and human.",
+    "businessTitle": "SpeakGuru for Business - Team Speaking Training Platform",
+    "businessDescription": "Turn speaking practice into assignable, trackable, reportable team capability for companies and schools.",
+    "newsTitle": "English Learning Insights & Speaking Guides | SpeakGuru",
+    "newsDescription": "Explore spoken English methods, real conversation scenarios, and AI speaking insights with SpeakGuru.",
+    "newsOgTitle": "English Learning Insights & Speaking Guides | SpeakGuru",
+    "newsOgDescription": "Learning methods, practical guides, and AI speaking insights.",
+    "newsPageTitle": "English Learning Insights · Page {page} | SpeakGuru",
+    "articleTitleSuffix": "SpeakGuru"
+  },
+  "brand": {
+    "name": "SpeakGuru",
+    "nameEn": "SpeakGuru",
+    "tagline": "Your scenario-based AI English speaking coach",
+    "company": "Hangzhou Huo Ideas Technology Co., Ltd."
+  },
+  "nav": {
+    "product": "Product",
+    "productCore": "Core product",
+    "productCoreDesc": "Scenario learning · AI conversation",
+    "how": "How it works",
+    "capabilities": "Features",
+    "scenes": "Scenarios",
+    "news": "Insights",
+    "about": "About",
+    "faq": "FAQ",
+    "downloadFree": "Download free",
+    "downloadApp": "Get the app",
+    "business": "Business",
+    "backConsumer": "Personal",
+    "freeTrial": "Free trial",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "openNav": "Open navigation",
+    "mainNav": "Main navigation",
+    "switchTheme": "Switch theme color",
+    "switchLight": "Switch to light mode",
+    "switchDark": "Switch to dark mode",
+    "businessHome": "Home",
+    "platform": "Platform",
+    "outcomes": "Outcomes",
+    "service": "Service",
+    "businessBadge": "Business",
+    "drawerTitle": "SpeakGuru Business",
+    "freeTrialOpen": "Start free trial",
+    "langZh": "中文",
+    "langEn": "EN"
+  },
+  "theme": {
+    "colorTitle": "Theme color",
+    "modeTitle": "Display mode",
+    "light": "Light",
+    "dark": "Dark",
+    "palettes": {
+      "guru": "Cloud blue-pink",
+      "mint": "Mint lilac",
+      "violet": "Mist lilac",
+      "sunset": "Peach apricot",
+      "aurora": "Aurora blue-pink",
+      "jade": "Jade mint",
+      "nebula": "Nebula purple",
+      "ember": "Vibrant orange"
+    }
+  },
+  "footer": {
+    "product": "Product",
+    "how": "How it works",
+    "capabilities": "Features",
+    "scenes": "Scenarios",
+    "services": "Services",
+    "business": "Business",
+    "news": "Insights",
+    "about": "About",
+    "faq": "FAQ",
+    "legal": "Legal",
+    "terms": "Terms of use",
+    "privacy": "Privacy policy",
+    "taglineLine2": "Helping Chinese speakers truly speak English"
+  },
+  "download": {
+    "title": "Download the app",
+    "subtitle": "Available on iOS / Android. Scan the QR code or open the store.",
+    "iosStore": "App Store",
+    "androidStore": "MyApp",
+    "iosCta": "Download on App Store",
+    "androidCta": "Download for Android",
+    "tip": "Scan with your phone, or tap a button to open the store",
+    "iosQrAlt": "iOS download QR code",
+    "androidQrAlt": "Android download QR code"
+  },
+  "home": {
+    "heroTitleBefore": "Your ",
+    "heroTitleAccent": "scenario-based AI",
+    "heroTitleAfter": " English speaking coach",
+    "heroSub": "Help Chinese speakers truly speak English. Personalized scenarios · real-time pronunciation feedback · speaking radar. Just 10 minutes a day for more natural English.",
+    "heroCta": "Download free",
+    "coverAlt": "SpeakGuru app product showcase",
+    "bubbleA": "Live natural dialogue",
+    "bubbleB": "AI pronunciation coaching",
+    "bubbleC": "Speak anytime, anywhere",
+    "stats": [
+      {
+        "num": "10 min",
+        "label": "Daily practice"
+      },
+      {
+        "num": "99%",
+        "label": "AI feedback accuracy"
+      },
+      {
+        "num": "4.9★",
+        "label": "App Store rating"
+      },
+      {
+        "num": "10M+",
+        "label": "Learners served"
+      }
+    ],
+    "honorsTitle": "Recognized by industry authorities",
+    "honorsSub": "With strong product and service quality, SpeakGuru has earned broad user praise and recognition from leading industry organizations.",
+    "viewCertificate": "View full certificate →",
+    "awards": [
+      {
+        "issuer": "OPENAIGC Developer Contest",
+        "title": "1st place · Savior AI Creativity",
+        "desc": "2nd Savior Cup OPENAIGC Developer Contest — 1st place in Savior AI Creativity"
+      },
+      {
+        "issuer": "Suzhou Global Tech Startup Contest",
+        "title": "Global tech startup award",
+        "desc": "Winner of the 2024 “Win in Suzhou · Create the Future” Global Tech Startup Contest"
+      },
+      {
+        "issuer": "Haidian Cultural & Creative Contest",
+        "title": "2nd prize · Haidian Creative",
+        "desc": "2024 Haidian Cultural & Creative Contest — 2nd prize, AI Haidian & Culture track"
+      },
+      {
+        "issuer": "AI Innovation Application Contest",
+        "title": "Multiple AI contest honors",
+        "desc": "Wuxi International AI Innovation Application Contest winner; OPENAIGC Dark Horse Award"
+      },
+      {
+        "issuer": "Yangtze River Delta Computing Contest",
+        "title": "3rd place · Computing & Algorithms",
+        "desc": "2024 Yangtze River Delta (Wuhu) Computing & Algorithm Innovation Contest — 3rd place, data track"
+      }
+    ],
+    "painTitle": "Why years of study still leave you silent?",
+    "painSub": "It's not effort—it's practice. Hard to speak in key moments, generic courses don't transfer, and progress is hard to see.",
+    "pains": [
+      {
+        "tag": "Pain 01 · Scenario freeze",
+        "title": "Fine in writing, silent in key moments",
+        "body": "Emails and docs are manageable; in English meetings, client calls, or live updates, words won't form. Fear of mistakes leads to silence or switching back to Chinese."
+      },
+      {
+        "tag": "Pain 02 · Wrong practice",
+        "title": "Generic lessons don't transfer; too much shadowing, too little dialogue",
+        "body": "Most courses are generic and miss your industry or role. Listening and shadowing dominate—vocabulary feels familiar until a real conversation freezes you."
+      },
+      {
+        "tag": "Pain 03 · Fuzzy progress",
+        "title": "Hard to measure progress, easy to lose direction",
+        "body": "You practice a lot but can't tell strengths from weaknesses. Without a clear skill map and trajectory, persistence relies on gut feeling."
+      }
+    ],
+    "howTitle": "How SpeakGuru helps you speak",
+    "howSub": "Start from scenarios you'll actually use. Connect content, conversation practice, and personalized feedback—with speaking output at the center, training listening, reading, and writing along the way.",
+    "steps": [
+      {
+        "title": "Scenario",
+        "short": "Matched to your role and context",
+        "heading": "The right scenario beats memorizing a thousand words",
+        "body": "Don't start from “today's grammar.” Start from moments you must speak: project updates, client calls, hosting meetings, interviews… Organized by industry and role so every line is useful next time.",
+        "points": [
+          "Targeted: plot, examples, and vocabulary share one communication goal",
+          "Usable: practice conversation context, not textbook small talk",
+          "Less anxiety: lock the occasion first, then learn"
+        ]
+      },
+      {
+        "title": "Foundation",
+        "short": "Core sentences and words first",
+        "heading": "Own key expressions before live practice",
+        "body": "Break down core vocabulary, natural phrases, and high-frequency patterns for your scenario. Short listen–read–speak drills make common expressions truly yours.",
+        "points": [
+          "Focused: learn only what this scenario needs",
+          "Sticky memory: words bound to context, not isolated lists",
+          "Practice as you learn: every point leads to a speaking task"
+        ]
+      },
+      {
+        "title": "Dialogue",
+        "short": "Goal-based practice + score reports",
+        "heading": "Complete communication goals like real talk",
+        "body": "AI follows up based on your answers, simulating uncertainty in real conversation. Finish the goal and get instant scores plus improvement tips.",
+        "points": [
+          "Free expression: no fixed script",
+          "Instant feedback: pronunciation, grammar, and phrasing together",
+          "Replayable: switch dialogue branches in the same scenario"
+        ]
+      },
+      {
+        "title": "Progress",
+        "short": "Your skill profile, always updating",
+        "heading": "Every speaking moment becomes visible progress",
+        "body": "Your speaking profile updates continuously on CEFR standards—pronunciation, fluency, vocabulary, and expression over time.",
+        "points": [
+          "Visible skills: know strengths and gaps",
+          "Clear trajectory: long-term trends, not gut feel",
+          "Smarter practice: content adapts to weak spots"
+        ]
+      }
+    ],
+    "capsTitle": "Core capabilities of SpeakGuru",
+    "capsSub": "As a pioneer in AI English learning, SpeakGuru helps you overcome silent English with these core features.",
+    "capabilities": [
+      {
+        "title": "Assessment",
+        "body": "Proactive CEFR assessment sets your baseline; practice automatically tracks growth—so you never finish without knowing if you improved.",
+        "p1": "Proactive assessment: locate your level on CEFR",
+        "p2": "Auto tracking: every session updates your profile"
+      },
+      {
+        "title": "Free talk",
+        "body": "Natural multi-turn talk with an AI tutor—no fixed scripts, real on-the-spot expression.",
+        "p1": "Open dialogue: follow-ups based on your answers",
+        "p2": "Speak anytime: no time or place limits"
+      },
+      {
+        "title": "Pronunciation",
+        "body": "Detect issues across phonemes, stress, and intonation—with clear models to follow.",
+        "p1": "Instant correction: know what went wrong right away",
+        "p2": "Standard models: shadow and improve quickly"
+      },
+      {
+        "title": "Grammar",
+        "body": "Catch grammar issues without stopping your flow, and offer more natural alternatives.",
+        "p1": "Error pinpointing: why it sounds unnatural",
+        "p2": "Better phrasing: say the same idea more idiomatically"
+      },
+      {
+        "title": "Vocabulary",
+        "body": "Place new words in real contexts; association, review, and speaking use build lasting memory.",
+        "p1": "Contextual memory: no isolated word lists",
+        "p2": "Active review: words reappear naturally later"
+      },
+      {
+        "title": "Streaks",
+        "body": "Turn daily micro-goals into a growth streak with light positive feedback.",
+        "p1": "Daily tasks: doable in 5 minutes",
+        "p2": "Streak motivation: make consistency feel rewarding"
+      },
+      {
+        "title": "Leaderboard",
+        "body": "Compare effective practice time and task completion with peers in healthy competition.",
+        "p1": "Real data: only effective speaking practice counts",
+        "p2": "Team motivation: personal and org boards together"
+      }
+    ],
+    "scenesTitle": "Core scenarios covered—learn and use right away",
+    "scenesSub": "Built on large-scale data and real workplace corpora, SpeakGuru offers tens of thousands of AI scenario lessons for real life and work.",
+    "scenePreview": "Preview",
+    "sceneAlt": "{name} scenario",
+    "scenes": [
+      {
+        "name": "Daily talk",
+        "detail": "Ordering · chatting · calls"
+      },
+      {
+        "name": "Workplace",
+        "detail": "Meetings · updates · clients"
+      },
+      {
+        "name": "Exams & interviews",
+        "detail": "Jobs · grad school · study abroad"
+      },
+      {
+        "name": "Travel abroad",
+        "detail": "Airport · hotel · directions"
+      }
+    ],
+    "scenePickLabel": "Pick a specific situation",
+    "sceneDownloadCta": "Download the app for this scenario",
+    "sceneAiLabel": "Opening line",
+    "sceneGoalsTitle": "Dialogue goals",
+    "sceneSentencesTitle": "Key sentences",
+    "sceneVocabTitle": "Key vocabulary",
+    "sceneAiAlt": "AI tutor",
+    "bizTitle": "Speaking training management for teams",
+    "bizBody": "Turn speaking practice into assignable, trackable, reportable capability—and solve English speaking challenges for organizations.",
+    "bizPoints": [
+      "Org & seat management with reclaim-on-exit",
+      "Task assignment, check-in rules, completion tracking",
+      "Learning dashboards with clear, reportable results"
+    ],
+    "bizCta": "Explore business →",
+    "bizImgAlt": "Business admin dashboard overview",
+    "reviewsTitle": "Real user reviews",
+    "reviewsSub": "Genuine App Store feedback from millions of learners.",
+    "reviews": [
+      [
+        "Great speaking app",
+        "Aug 1 · Stubborn Walker",
+        "A solid speaking practice app that can also assess your level."
+      ],
+      [
+        "SpeakGuru is awesome",
+        "Aug 1 · l554。",
+        "Excellent for beginners—lots of scenarios to choose from!"
+      ],
+      [
+        "Quality app",
+        "Aug 1 · zzze0913",
+        "More targeted than others—it tells you if phrasing is natural and pronunciation is accurate."
+      ],
+      [
+        "Useful",
+        "Aug 1 · tan77000",
+        "Finally found foreign-trade speaking practice in this app!"
+      ],
+      [
+        "Works well",
+        "Jul 31 · sdpdd12398",
+        "Spent the afternoon on it—assessment reports help me improve."
+      ],
+      [
+        "Great for IELTS prep",
+        "Jul 31 · Matsui Akiba",
+        "It revises answers and corrects pronunciation. Will keep using it."
+      ],
+      [
+        "Very practical",
+        "Jul 29 · Big & Little Flower",
+        "AI scenario practice plus pronunciation correction."
+      ],
+      [
+        "Solid speaking practice",
+        "Jul 29 · Zou Manfang Rose Zo",
+        "Finally an English speaking app that fits me. Recommended."
+      ]
+    ],
+    "faqTitle": "FAQ",
+    "faqSideTitle": "Start today—speak today",
+    "faqSideSub": "Try scenario-based AI English speaking for free.",
+    "faqSideDownload": "Download free",
+    "faqSideBizHint": "School, institution, or company team?",
+    "faqSideBiz": "Talk to business",
+    "faqs": [
+      [
+        "Can beginners use it?",
+        "Yes. Gentler onboarding with hints, models, and Chinese support—progress step by step without jumping straight into free talk."
+      ],
+      [
+        "Is AI feedback accurate vs human tutors?",
+        "AI is instant, affordable, and high-frequency—great for daily drills. Complex expression and deep coaching pair well with human tutors."
+      ],
+      [
+        "Will I just chase scores without real speaking?",
+        "SpeakGuru focuses on task-based dialogue and real situations. You clear a scenario only by completing communication goals."
+      ],
+      [
+        "Is the mic private? Which devices?",
+        "Audio is used only for practice and feedback; manage permissions in settings. Supports iOS and Android."
+      ],
+      [
+        "How do companies / schools get started?",
+        "Business supports seat management, assignments, and learning dashboards. Contact us via the business entry."
+      ]
+    ],
+    "finalTitle": "Speak with confidence—start now",
+    "finalSub": "In just 5 minutes, finish your first AI English conversation with SpeakGuru.",
+    "finalDownload": "Download free",
+    "finalBusiness": "Explore business",
+    "sceneCategories": {
+      "daily": {
+        "name": "Daily talk",
+        "intents": [
+          {
+            "label": "Small talk",
+            "title": "Casual chat",
+            "fear": "Worried you'll run out of words after hello",
+            "ai": "Hey! Long time no see. How have you been?",
+            "goals": [
+              "Respond to greetings",
+              "Raise a topic",
+              "Wrap up naturally"
+            ],
+            "sentences": [
+              "Pretty good, just busy with a new project.",
+              "What about you? Anything exciting lately?"
+            ],
+            "vocab": [
+              "lately",
+              "pretty good",
+              "catch up"
+            ]
+          },
+          {
+            "label": "Quick phone errands",
+            "title": "Everyday calls",
+            "fear": "Worried you'll react slowly on the phone",
+            "ai": "Hello, this is Riverside Clinic. How can I help?",
+            "goals": [
+              "State your purpose",
+              "Set a time",
+              "Confirm details"
+            ],
+            "sentences": [
+              "I'd like to make an appointment for Friday.",
+              "Could you please repeat the address?"
+            ],
+            "vocab": [
+              "appointment",
+              "available",
+              "confirm"
+            ]
+          },
+          {
+            "label": "Opinions & disagreement",
+            "title": "Sharing opinions",
+            "fear": "Worried disagreement sounds too sharp",
+            "ai": "I think remote work kills teamwork. What do you think?",
+            "goals": [
+              "Disagree gently",
+              "Give reasons",
+              "Seek common ground"
+            ],
+            "sentences": [
+              "I see your point, but I have a different view.",
+              "Maybe a hybrid setup could work for both sides."
+            ],
+            "vocab": [
+              "however",
+              "on the other hand",
+              "compromise"
+            ]
+          },
+          {
+            "label": "Ordering & invites",
+            "title": "Ordering / invites",
+            "fear": "Worried you won't recover after a declined invite",
+            "ai": "Are you free this weekend?",
+            "goals": [
+              "Extend an invite",
+              "Agree time & place",
+              "Handle rescheduling"
+            ],
+            "sentences": [
+              "Want to grab coffee on Saturday afternoon?",
+              "No worries if you're busy—maybe next week?"
+            ],
+            "vocab": [
+              "grab",
+              "available",
+              "reschedule"
+            ]
+          }
+        ]
+      },
+      "career": {
+        "name": "Workplace",
+        "intents": [
+          {
+            "label": "Host / drive English meetings",
+            "title": "Hosting a project update",
+            "fear": "Worried you'll lose the thread and stall the agenda",
+            "ai": "Thanks everyone for joining. Shall we start with the agenda?",
+            "goals": [
+              "Open and confirm agenda",
+              "Keep discussion on track",
+              "Close with next steps & owners"
+            ],
+            "sentences": [
+              "Let's kick off with a quick agenda review.",
+              "I'd like to bring us back to the main point."
+            ],
+            "vocab": [
+              "agenda",
+              "align",
+              "takeaway",
+              "owner"
+            ]
+          },
+          {
+            "label": "Update your manager",
+            "title": "Upward project update",
+            "fear": "Worried you'll freeze when asked about progress and risks",
+            "ai": "Come in. I see you have an update on the project.",
+            "goals": [
+              "Proactively report progress",
+              "Clarify completion & results",
+              "Raise risks and adjustments"
+            ],
+            "sentences": [
+              "I'd like to give you a quick update on the campaign.",
+              "We're at 70% completion; one risk is the vendor delay."
+            ],
+            "vocab": [
+              "update",
+              "progress",
+              "risk",
+              "timeline"
+            ]
+          },
+          {
+            "label": "Client objections & clarifying needs",
+            "title": "Handling objections",
+            "fear": "Worried follow-ups panic you and blur value",
+            "ai": "I'm not sure this pricing works for us. Can you clarify?",
+            "goals": [
+              "Restate concerns",
+              "Clarify scope",
+              "Offer options"
+            ],
+            "sentences": [
+              "I hear your concern about the budget.",
+              "Would it help if we phased the rollout?"
+            ],
+            "vocab": [
+              "concern",
+              "clarify",
+              "trade-off",
+              "option"
+            ]
+          },
+          {
+            "label": "Cross-team resources",
+            "title": "Cross-team coordination",
+            "fear": "Worried you'll sound pushy or unclear",
+            "ai": "Our team is at capacity this week. What do you need exactly?",
+            "goals": [
+              "State ask & deadline",
+              "Propose how to collaborate",
+              "Confirm mutual commitments"
+            ],
+            "sentences": [
+              "We need two engineers by Friday to hit the launch.",
+              "Can we share ownership on the integration piece?"
+            ],
+            "vocab": [
+              "capacity",
+              "priority",
+              "handoff",
+              "dependency"
+            ]
+          }
+        ]
+      },
+      "exam": {
+        "name": "Exams & interviews",
+        "intents": [
+          {
+            "label": "Self-intro (1 min)",
+            "title": "Interview · self-intro",
+            "fear": "Worried you'll overrun, miss focus, or fumble the ending",
+            "ai": "Thanks for coming in. Could you briefly introduce yourself?",
+            "goals": [
+              "30s background",
+              "Highlight fit",
+              "Transition to role interest"
+            ],
+            "sentences": [
+              "I'm a product manager with 5 years in B2B SaaS.",
+              "What draws me to this role is…"
+            ],
+            "vocab": [
+              "background",
+              "responsible for",
+              "impact"
+            ]
+          },
+          {
+            "label": "Deep-dive on projects",
+            "title": "Project deep-dive",
+            "fear": "Worried logic breaks under detail questions",
+            "ai": "Tell me about a project you're most proud of.",
+            "goals": [
+              "STAR structure",
+              "Quantify results",
+              "Handle follow-ups"
+            ],
+            "sentences": [
+              "The challenge was low activation in week one.",
+              "We improved retention by 18% in one quarter."
+            ],
+            "vocab": [
+              "challenge",
+              "metric",
+              "trade-off"
+            ]
+          },
+          {
+            "label": "Grad-school re-interview intro",
+            "title": "Grad re-interview intro",
+            "fear": "Worried you sound memorized and fall apart if interrupted",
+            "ai": "Please introduce yourself in English.",
+            "goals": [
+              "Academic background",
+              "Research interest",
+              "Why this program"
+            ],
+            "sentences": [
+              "My research interest lies in human-AI interaction.",
+              "I hope to continue this work in your lab."
+            ],
+            "vocab": [
+              "undergraduate",
+              "thesis",
+              "motivation"
+            ]
+          },
+          {
+            "label": "Behavioral STAR answers",
+            "title": "Behavioral STAR",
+            "fear": "Worried the story scatters without a closed outcome",
+            "ai": "Describe a time you handled disagreement in a team.",
+            "goals": [
+              "Clear STAR",
+              "Show collaboration",
+              "Share transferable lessons"
+            ],
+            "sentences": [
+              "I scheduled a short alignment meeting with data.",
+              "We agreed on a shared success metric."
+            ],
+            "vocab": [
+              "conflict",
+              "align",
+              "outcome"
+            ]
+          }
+        ]
+      },
+      "travel": {
+        "name": "Travel abroad",
+        "intents": [
+          {
+            "label": "Airport check-in & security",
+            "title": "Airport check-in talk",
+            "fear": "Worried you blank at the counter",
+            "ai": "Good morning. May I see your passport and booking?",
+            "goals": [
+              "Hand over documents",
+              "Confirm baggage",
+              "Ask about the gate"
+            ],
+            "sentences": [
+              "I'd like to check in for flight CA981.",
+              "Is this bag within the weight limit?"
+            ],
+            "vocab": [
+              "boarding pass",
+              "baggage",
+              "gate"
+            ]
+          },
+          {
+            "label": "Hotel check-in / issues",
+            "title": "Hotel check-in & issues",
+            "fear": "Worried you can't explain room problems",
+            "ai": "Welcome. Do you have a reservation with us?",
+            "goals": [
+              "Check in",
+              "Describe the issue",
+              "Request help"
+            ],
+            "sentences": [
+              "I have a reservation under Wang.",
+              "The air conditioning isn't working. Could you help?"
+            ],
+            "vocab": [
+              "reservation",
+              "issue",
+              "maintenance"
+            ]
+          },
+          {
+            "label": "Directions & transport",
+            "title": "Directions & transport",
+            "fear": "Worried you won't understand directions",
+            "ai": "Need any help? You look a bit lost.",
+            "goals": [
+              "Ask the way",
+              "Confirm by repeating",
+              "Thank and leave"
+            ],
+            "sentences": [
+              "Excuse me, how do I get to the subway station?",
+              "So I go straight and turn left at the lights?"
+            ],
+            "vocab": [
+              "straight",
+              "block",
+              "transfer"
+            ]
+          },
+          {
+            "label": "Ordering & allergies",
+            "title": "Restaurant ordering",
+            "fear": "Worried you can't explain allergies or preferences",
+            "ai": "Are you ready to order?",
+            "goals": [
+              "Order",
+              "State restrictions",
+              "Confirm preparation"
+            ],
+            "sentences": [
+              "I'd like the grilled salmon, please.",
+              "I'm allergic to peanuts. Is this dish safe?"
+            ],
+            "vocab": [
+              "allergic",
+              "spicy",
+              "bill"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "about": {
+    "eyebrow": "About Huo Ideas · ABOUT US",
+    "heroTitle1": "With the power of AI,",
+    "heroTitle2": "help everyone ",
+    "heroTitleAccent": "speak with confidence",
+    "intro": "We are Huo Ideas, the team behind SpeakGuru. We explore AI and language learning so spoken English practice feels more natural and human.",
+    "cta": "Meet SpeakGuru →",
+    "brandAlt": "SpeakGuru brand mark",
+    "brandTag": "A warm AI speaking partner",
+    "tags": [
+      "Real dialogue",
+      "Scenario practice",
+      "Personalized feedback"
+    ],
+    "whoEyebrow": "Who we are",
+    "whoTitle1": "Focused on AI,",
+    "whoTitle2": "and every time you speak",
+    "p1": "Hangzhou Huo Ideas Technology focuses on AI for language learning. SpeakGuru is our core product for AI English speaking practice.",
+    "p2": "Built by a Tsinghua-background team, SpeakGuru blends natural dialogue, immersive scenarios, pronunciation coaching, and expression polish into daily learning—helping users move from knowing what to say to actually saying it.",
+    "p3": "We believe language learning is about communication. Helping learners want to speak, enjoy speaking, and build confidence through practice is why we craft the product.",
+    "whatEyebrow": "What we do",
+    "whatTitle": "Turning technology into learning you can feel",
+    "values": [
+      {
+        "number": "01",
+        "title": "Make dialogue more natural",
+        "text": "We refine AI conversation around real exchange—moving practice from one-way shadowing to two-way communication and confidence."
+      },
+      {
+        "number": "02",
+        "title": "Keep learning close to life",
+        "text": "Daily life, workplace talk, travel, and interviews flow into speaking practice so expressions get used in real situations."
+      },
+      {
+        "number": "03",
+        "title": "Make progress visible",
+        "text": "Feedback on pronunciation, grammar, and expression reveals weak spots so every session has direction and speaking becomes a habit."
+      }
+    ],
+    "joinEyebrow": "Grow with us",
+    "joinTitle": "Help more people speak confidently with the world",
+    "joinBody": "Whether personal practice or team learning for companies and schools, we want every English conversation to feel more at ease.",
+    "joinCta": "Explore partnerships →"
+  },
+  "business": {
+    "heroTitleSuffix": "Business",
+    "heroH2a": "Make speaking training",
+    "heroH2b": "assignable, measurable, reportable",
+    "heroBody": "Connect real business scenarios, AI speaking practice, and org data management—so every speaking moment builds team capability.",
+    "trialCta": "Start free trial",
+    "consultCta": "Consult / book a demo",
+    "proofUsers": "companies & schools trust us",
+    "proofSeats": "free trial seats",
+    "proofSeatsNum": "30 seats",
+    "proofService": "advisor-supported rollout",
+    "proofServiceLabel": "End-to-end",
+    "dashAlt": "SpeakGuru business learning dashboard",
+    "metricComplete": "task completion this month",
+    "metricSpeak": "team speaking time",
+    "trustAria": "Customer stories",
+    "trustTitle": "Trusted by customers",
+    "trustSub": "Serving 1000+ companies and schools across industries to improve English communication.",
+    "platformTitle": "Admin and learner sides as one",
+    "platformSub": "Admins assign tasks and review data; learners practice in the familiar app with automatic sync.",
+    "adminTitle": "Admin console",
+    "learnerTitle": "Learner app",
+    "adminAlt": "Business admin console",
+    "learnerAlt": "Business learner app",
+    "adminFeatures": [
+      "Custom org structure and role permissions (super admin, admin, leaders, etc.)",
+      "Bulk import members and assign seats",
+      "Assign course tasks, customize check-in rules, configure leaderboards",
+      "Clear dashboards with one-click export"
+    ],
+    "learnerFeatures": [
+      "Account data syncs with the personal app",
+      "View learning leaderboards anytime",
+      "Learning data auto-syncs to the business backend",
+      "Receive tasks and practice reminders"
+    ],
+    "outcomesTitle": "Every minute invested becomes a clear report",
+    "outcomesSub": "Beyond logins—focus on effective practice, task execution, and real skill change.",
+    "outcomes": [
+      {
+        "title": "Practice time",
+        "description": "Track individual and team practice time—real investment at a glance.",
+        "stat": "Effort"
+      },
+      {
+        "title": "Check-in completion",
+        "description": "Live completion after tasks are assigned—spot exceptions early.",
+        "stat": "Execution"
+      },
+      {
+        "title": "Skill trends",
+        "description": "Pronunciation, fluency, vocabulary, and expression profiles update with practice.",
+        "stat": "Outcomes"
+      }
+    ],
+    "serviceTitle": "From trial to review—advisors support end to end",
+    "serviceSub": "Start from real business goals—not a “ship accounts and walk away” training project.",
+    "serviceSteps": [
+      [
+        "01",
+        "Needs diagnosis",
+        "Understand industry, roles, headcount, and speaking pain points to set project goals."
+      ],
+      [
+        "02",
+        "Trial setup",
+        "Open 30 trial seats; configure org, course tasks, and check-in rules."
+      ],
+      [
+        "03",
+        "Rollout",
+        "Import members, kick off communication; advisors track task execution."
+      ],
+      [
+        "04",
+        "Data review",
+        "Deliver team practice and skill reports; refine the next phase on weak spots."
+      ]
+    ],
+    "faqTitle": "Before you buy, you may also wonder",
+    "faqSub": "If you don't find an answer, advisors will explain one-on-one for your team.",
+    "faqContact": "Contact a business advisor",
+    "faqs": [
+      [
+        "Our industry is niche—do you have matching content?",
+        "Yes. SpeakGuru customizes AI English courses by national industry classification, covering tens of thousands of high-frequency scenarios, and can tailor by role and business goals."
+      ],
+      [
+        "Is AI feedback accurate vs human tutors?",
+        "AI is instant, affordable, and high-frequency—great for drills and task training. Complex expression and deep coaching pair well with human tutors."
+      ],
+      [
+        "Can we assign tasks, customize check-ins, and see stats?",
+        "Yes. The admin console supports org/member management, course tasks, check-in rules, leaderboards, and reports—process and results are measurable."
+      ],
+      [
+        "Can employees see each other's rankings?",
+        "Admins can enable and configure leaderboards and sync them to the learner app to build a positive learning culture."
+      ],
+      [
+        "What happens to seats when someone leaves?",
+        "You buy membership seats bound to seats, not personal accounts. Admins can reclaim and reassign anytime."
+      ],
+      [
+        "How do we purchase? Can you invoice?",
+        "We support special and general VAT invoices. Contracts, wire payments, and ordering are assisted one-on-one by advisors."
+      ]
+    ],
+    "finalTitle": "See your first team practice report within a week",
+    "finalSub": "Free trial of 30 seats—no complex deployment.",
+    "finalTrial": "Start free trial",
+    "finalDemo": "Book a demo",
+    "modalTrialTitle": "Start a free business trial",
+    "modalConsultTitle": "Book a business demo",
+    "modalTrialBody": "Scan to reach an advisor and open 30 free trial seats.",
+    "modalConsultBody": "Scan to add an advisor and get a plan tailored to your team.",
+    "modalQrAlt": "Business advisor QR code",
+    "modalHint": "Weekdays 9:00–18:00; advisors reply within 1 business day"
+  },
+  "news": {
+    "breadcrumb": "Breadcrumb",
+    "home": "Home",
+    "news": "Insights",
+    "article": "Article",
+    "heroTitleBefore": "From reading to ",
+    "heroTitleAccent": "confident speaking.",
+    "heroSub": "Explore English learning methods, real conversation scenarios, and AI speaking insights.",
+    "heroSub2": "Turn good methods into small daily progress.",
+    "heroMeta": "English learning · Practical guides · Product insights",
+    "latest": "Latest insights",
+    "pageTitle": "Insights · Page {page}",
+    "count": "{total} articles to keep you growing",
+    "minutes": "{n} min read",
+    "emptyTitle": "Good content is on the way",
+    "emptyBody": "New shares on English learning and confident expression are coming soon.",
+    "emptyCta": "Learn about SpeakGuru first →",
+    "prev": "← Previous",
+    "next": "Next →",
+    "pagination": "Article pagination",
+    "bottomTitle": "Try the methods you just read—out loud.",
+    "bottomSub": "With SpeakGuru, turn learning into real expression.",
+    "bottomCta": "Start practicing →",
+    "chineseNotice": "Article content is currently available in Chinese only.",
+    "back": "← Back to insights",
+    "updated": "Updated",
+    "endNote": "Turn methods into confidence for the next time you speak.",
+    "exploreMore": "Explore more insights →",
+    "sideTitle1": "What you learn,",
+    "sideTitle2": "say it out loud.",
+    "sideBody": "Practice natural expression with your AI English coach from real scenarios.",
+    "sideCta": "Try SpeakGuru ↗",
+    "related": "Keep reading",
+    "dateFallback": "Date unavailable",
+    "errorTitle": "Insights temporarily unavailable",
+    "errorBody": "The article service is unavailable. Please try again later.",
+    "errorRetry": "Reload",
+    "readAria": "Read full article: {title}"
+  }
+}

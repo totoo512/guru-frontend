@@ -1,0 +1,930 @@
+{
+  "meta": {
+    "homeTitle": "咕噜口语 - 场景化 AI 英语口语练习",
+    "homeDescription": "咕噜口语，你的场景化 AI 英语口语教练。",
+    "aboutTitle": "公司介绍 - 火山创想 · 咕噜口语 SpeakGuru",
+    "aboutDescription": "了解杭州火山创想科技有限公司与咕噜口语 SpeakGuru，探索 AI 技术如何让英语口语学习更自然、更有温度。",
+    "businessTitle": "咕噜口语企业版 - 团队口语训练管理系统",
+    "businessDescription": "把口语训练变成可布置、可追踪、可汇报的组织能力，服务企业与院校团队。",
+    "newsTitle": "英语学习资讯与口语指南 | 咕噜口语 SpeakGuru",
+    "newsDescription": "探索英语口语学习方法、真实交流场景与 AI 口语新知，和咕噜口语一起自信开口。",
+    "newsOgTitle": "英语学习资讯与口语指南 | 咕噜口语",
+    "newsOgDescription": "英语学习方法、实用指南与 AI 口语新知。",
+    "newsPageTitle": "英语学习资讯 · 第 {page} 页 | 咕噜口语",
+    "articleTitleSuffix": "咕噜口语"
+  },
+  "brand": {
+    "name": "咕噜口语",
+    "nameEn": "SpeakGuru",
+    "tagline": "你的场景化 AI 英语口语教练",
+    "company": "杭州火山创想科技有限公司"
+  },
+  "nav": {
+    "product": "产品",
+    "productCore": "核心产品",
+    "productCoreDesc": "场景学习 · AI 对话",
+    "how": "如何开口",
+    "capabilities": "核心功能",
+    "scenes": "场景",
+    "news": "资讯",
+    "about": "公司介绍",
+    "faq": "FAQ",
+    "downloadFree": "免费下载APP",
+    "downloadApp": "下载 APP",
+    "business": "了解企业版",
+    "backConsumer": "返回个人版",
+    "freeTrial": "免费试用",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单",
+    "openNav": "打开导航",
+    "mainNav": "主导航",
+    "switchTheme": "切换主题色",
+    "switchLight": "切换到白天模式",
+    "switchDark": "切换到夜间模式",
+    "businessHome": "首页",
+    "platform": "平台能力",
+    "outcomes": "学习效果",
+    "service": "服务流程",
+    "businessBadge": "企业版",
+    "drawerTitle": "咕噜口语企业版",
+    "freeTrialOpen": "免费开通试用",
+    "langZh": "中文",
+    "langEn": "EN"
+  },
+  "theme": {
+    "colorTitle": "主题色",
+    "modeTitle": "显示模式",
+    "light": "白天",
+    "dark": "夜间",
+    "palettes": {
+      "guru": "云朵蓝粉",
+      "mint": "薄荷青紫",
+      "violet": "雾霭丁香",
+      "sunset": "蜜桃奶杏",
+      "aurora": "极光蓝粉",
+      "jade": "翡翠薄荷",
+      "nebula": "星云紫",
+      "ember": "活力橙"
+    }
+  },
+  "footer": {
+    "product": "产品",
+    "how": "如何开口",
+    "capabilities": "核心功能",
+    "scenes": "练习场景",
+    "services": "服务",
+    "business": "企业版",
+    "news": "资讯",
+    "about": "公司介绍",
+    "faq": "常见问题",
+    "legal": "法律",
+    "terms": "用户协议",
+    "privacy": "隐私政策",
+    "taglineLine2": "帮中国人真正开口说英语"
+  },
+  "download": {
+    "title": "下载 APP",
+    "subtitle": "支持 iOS / Android，扫码或选择应用商店下载。",
+    "iosStore": "App Store",
+    "androidStore": "应用宝",
+    "iosCta": "App Store 下载",
+    "androidCta": "Android 下载",
+    "tip": "使用手机扫码，或点击对应按钮前往应用商店",
+    "iosQrAlt": "iOS 下载二维码",
+    "androidQrAlt": "Android 下载二维码"
+  },
+  "home": {
+    "heroTitleBefore": "你的 ",
+    "heroTitleAccent": "场景化 AI",
+    "heroTitleAfter": " 英语口语教练",
+    "heroSub": "帮中国人真正开口说英语。个性化场景 · 实时纠音 · 口语能力雷达，每天 10 分钟，让你的英语像母语一样自然。",
+    "heroCta": "免费下载APP开始体验",
+    "coverAlt": "咕噜口语 APP 产品展示",
+    "bubbleA": "实时自然对话",
+    "bubbleB": "AI 发音纠正",
+    "bubbleC": "随时随地开口",
+    "stats": [
+      {
+        "num": "10 min",
+        "label": "每日练习即可"
+      },
+      {
+        "num": "99%",
+        "label": "AI 高精度纠音"
+      },
+      {
+        "num": "4.9★",
+        "label": "App Store 评分"
+      },
+      {
+        "num": "1000W+",
+        "label": "累计学习用户"
+      }
+    ],
+    "honorsTitle": "荣获行业权威机构颁奖",
+    "honorsSub": "咕噜口语通过提供优质的产品和服务，收获了大量用户的广泛好评，亦得到了行业权威机构的高度认可",
+    "viewCertificate": "查看完整证书 →",
+    "awards": [
+      {
+        "issuer": "OPENAIGC 开发者大赛",
+        "title": "拯救姬 AI 创意赛第一名",
+        "desc": "第二届拯救者杯 OPENAIGC 开发者大赛，荣获拯救姬 AI 创意赛第一名"
+      },
+      {
+        "issuer": "苏州全球科技创业大赛",
+        "title": "全球科技创业大赛奖",
+        "desc": "「赢在苏州 · 创赢未来」2024 全球科技创业大赛优胜奖"
+      },
+      {
+        "issuer": "海淀文化创意大赛",
+        "title": "海淀文创大赛二等奖",
+        "desc": "2024 海淀文化创意大赛 AI 海淀 & 文化强区赛道二等奖"
+      },
+      {
+        "issuer": "AI 创新应用大赛",
+        "title": "AI 大赛多项荣誉",
+        "desc": "无锡国际人工智能创新应用大赛优胜奖、OPENAIGC 开发者大赛 AI 黑马奖"
+      },
+      {
+        "issuer": "长三角算力算法大赛",
+        "title": "算力算法大赛季军",
+        "desc": "2024 长三角（芜湖）算力算法创新应用大赛数据赛道季军"
+      }
+    ],
+    "painTitle": "为什么学了十多年，却还是哑巴英语？",
+    "painSub": "不是不够努力，而是练法不对：关键场合开不了口、通用课用不上、练了也不知道有没有进步。",
+    "pains": [
+      {
+        "tag": "痛点 01 · 场景失语",
+        "title": "读写尚可，关键场合不敢说",
+        "body": "邮件、文档还能应付；一到英文会议、客户对接、现场汇报，脑子里有词却组织不起来，怕说错、怕被追问，只好沉默或切回中文。"
+      },
+      {
+        "tag": "痛点 02 · 练法错位",
+        "title": "通用课学了用不上，跟读多、对话少",
+        "body": "市面课程多为通用内容，缺少行业/岗位定制，学完对不上你的会话语境。再加上听力跟读占大头，真正对话很少——单词刷得熟，一到真人对话就卡壳。"
+      },
+      {
+        "tag": "痛点 03 · 效果模糊",
+        "title": "进步难量化，越学越容易迷失",
+        "body": "练了很多，却说不清自己强在哪、弱在哪；没有清晰能力画像和变化轨迹，坚持靠感觉，方向感越来越差。"
+      }
+    ],
+    "howTitle": "咕噜是如何帮你开口的",
+    "howSub": "从你会用到的场景出发，把学习内容、对话练习和个性化反馈串成一条线，以口语输出为核心，过程中自然而然全方位锻炼听说读写",
+    "steps": [
+      {
+        "title": "选场景",
+        "short": "内容针对你的岗位与语境",
+        "heading": "选对场景，比多背一千个单词更重要",
+        "body": "不从「今日语法点」开始，而从你真实要开口的场合开始：项目汇报、客户对接、会议主持、面试应答……按行业与岗位组织内容，让每一句都指向「下次用得上」。",
+        "points": [
+          "针对性强：情节、例句、词汇围绕同一沟通目标",
+          "练完能用：练的是会话语境，不是教科书闲聊",
+          "降低焦虑：先锁定场合，再进入学习"
+        ]
+      },
+      {
+        "title": "打基础",
+        "short": "场景核心句与词，先吃透",
+        "heading": "先掌握关键表达，再进入实战",
+        "body": "围绕目标场景拆解核心词汇、地道表达和高频句型，通过听、读、说的短练习，让常用表达真正变成自己的语言。",
+        "points": [
+          "重点突出：只学当前场景真正需要的表达",
+          "记忆牢固：词句和语境绑定，不再孤立背诵",
+          "随学随练：每个知识点都紧跟开口任务"
+        ]
+      },
+      {
+        "title": "实战对话",
+        "short": "目标导向通关 + 评分报告",
+        "heading": "像真实交流一样完成沟通目标",
+        "body": "AI 会根据你的回答继续追问，模拟真实对话的不确定性。完成沟通目标后即时生成评分和优化建议。",
+        "points": [
+          "自由表达：不依赖固定台词",
+          "即时反馈：发音、语法、表达同步分析",
+          "反复挑战：同一场景可切换不同对话分支"
+        ]
+      },
+      {
+        "title": "进步追踪",
+        "short": "专属能力画像，动态可见",
+        "heading": "每一次开口，都沉淀为看得见的进步",
+        "body": "基于 CEFR 标准持续更新你的口语能力画像，清晰呈现发音、流利度、词汇和表达等维度的变化。",
+        "points": [
+          "能力可视：知道自己强在哪里、弱在哪里",
+          "轨迹清晰：长期趋势不再凭感觉",
+          "练习推荐：根据薄弱项自动调整内容"
+        ]
+      }
+    ],
+    "capsTitle": "咕噜口语的核心能力",
+    "capsSub": "咕噜作为 AI 英语学习的开创者、领导者，通过下列核心功能帮你克服哑巴英语。",
+    "capabilities": [
+      {
+        "title": "能力测评体系",
+        "body": "主动 CEFR 测评摸清起点，练习中自动追踪能力变化——解决「学完不知道有没有进步」。",
+        "p1": "主动测评：按 CEFR 国际标准定位当前等级",
+        "p2": "自动追踪：每次练习反哺画像，轨迹随表现更新"
+      },
+      {
+        "title": "自由对话",
+        "body": "和 AI 外教展开自然的多轮交流，不背固定台词，真正练习临场表达。",
+        "p1": "开放对话：根据你的回答实时追问",
+        "p2": "随时开口：不受时间与地点限制"
+      },
+      {
+        "title": "发音纠错",
+        "body": "从音素、重音和语调多维度识别发音问题，并给出清晰示范。",
+        "p1": "即时纠错：说完马上知道问题在哪里",
+        "p2": "标准示范：跟读对比，快速改善发音"
+      },
+      {
+        "title": "语法润色",
+        "body": "在不打断表达的前提下发现语法问题，并给出更自然、更地道的说法。",
+        "p1": "错误定位：清楚解释为什么不自然",
+        "p2": "表达升级：同一意思学会更地道地说"
+      },
+      {
+        "title": "单词联想记忆",
+        "body": "把新词放回真实语境，通过联想、复现与开口运用形成长期记忆。",
+        "p1": "语境记忆：不再孤立背单词",
+        "p2": "主动复现：在后续对话中自然遇见"
+      },
+      {
+        "title": "连胜打卡",
+        "body": "把每天的小目标变成连续成长记录，用轻量正反馈帮助养成开口习惯。",
+        "p1": "每日任务：5 分钟也能完成",
+        "p2": "连续激励：让坚持更有成就感"
+      },
+      {
+        "title": "学习排行榜",
+        "body": "和同伴比较有效练习时长与任务完成度，在良性竞争中持续进步。",
+        "p1": "真实数据：只记录有效口语练习",
+        "p2": "团队激励：个人与组织榜单同步展示"
+      }
+    ],
+    "scenesTitle": "核心场景全覆盖，即学即用",
+    "scenesSub": "咕噜口语依托海量大数据与真实职场语料库，精心研发数万节 AI 情景课程，全面覆盖生活、工作的实际语言需求。",
+    "scenePreview": "内容预览",
+    "sceneAlt": "{name}场景",
+    "scenes": [
+      {
+        "name": "日常交流",
+        "detail": "点餐 · 闲聊 · 电话"
+      },
+      {
+        "name": "职场商务",
+        "detail": "开会 · 汇报 · 客户"
+      },
+      {
+        "name": "考试面试",
+        "detail": "求职 · 复试 · 留学"
+      },
+      {
+        "name": "旅行出国",
+        "detail": "机场 · 酒店 · 问路"
+      }
+    ],
+    "scenePickLabel": "选择具体场合",
+    "sceneDownloadCta": "下载 APP 练这个场景",
+    "sceneAiLabel": "对方开场",
+    "sceneGoalsTitle": "对话目标",
+    "sceneSentencesTitle": "核心例句",
+    "sceneVocabTitle": "关键词汇",
+    "sceneAiAlt": "AI 外教",
+    "bizTitle": "给团队的口语训练管理系统",
+    "bizBody": "把「练口语」变成可布置、可追踪、可汇报的组织能力。帮企业省心省力解决英语口语难题。",
+    "bizPoints": [
+      "组织与席位管理，离职可回收再分配",
+      "任务下发、打卡规则与完成率追踪",
+      "学习数据看板，效果清晰可汇报"
+    ],
+    "bizCta": "了解企业版 →",
+    "bizImgAlt": "企业管理后台数据概览",
+    "reviewsTitle": "用户真实评价",
+    "reviewsSub": "来自上千万用户的 App Store 真实反馈。",
+    "reviews": [
+      [
+        "练口语好软件",
+        "8月1日 · 倔强走下去",
+        "是款练口语的好软件，还可以评测你的水平。"
+      ],
+      [
+        "咕噜口语太棒了",
+        "8月1日 · l554。",
+        "特别棒的软件，作为初学者来说提供了很棒的平台，有各种场景可挑选！"
+      ],
+      [
+        "优质app",
+        "8月1日 · zzze0913",
+        "我认为这个ai app比其他的更加有针对性，他会告诉你的表达是否地道，发音是否标准"
+      ],
+      [
+        "好用",
+        "8月1日 · tan77000",
+        "找了很久外贸相关口语，终于在这个app找到了！"
+      ],
+      [
+        "很好用",
+        "7月31日 · sdpdd12398",
+        "今天玩了一下午，会给测评报告 方便改进"
+      ],
+      [
+        "ai练口语特别适合雅思备考人",
+        "7月31日 · 松井秋葉",
+        "不仅能修改回答还能纠正发音，会继续使用几天看看效果。"
+      ],
+      [
+        "咕噜口语好实用",
+        "7月29日 · 大花小花见哈哈",
+        "有AI场景练习，还可以矫正口语不正。"
+      ],
+      [
+        "练习口语很不错",
+        "7月29日 · 邹满芳Rose Zo",
+        "终于找到一款适合自己的英语口语软件，推荐。"
+      ]
+    ],
+    "faqTitle": "常见问题",
+    "faqSideTitle": "现在开始，今天就能开口",
+    "faqSideSub": "免费体验场景化 AI 英语口语练习。",
+    "faqSideDownload": "免费下载 APP",
+    "faqSideBizHint": "教育机构、学校或企业团队？",
+    "faqSideBiz": "咨询企业版",
+    "faqs": [
+      [
+        "没有英语基础能用吗？",
+        "可以。入门难度更友好，支持提示、示范与中文辅助，循序渐进开口，不必一上来硬刚自由对话。"
+      ],
+      [
+        "AI 反馈准吗？和真人外教比怎样？",
+        "AI 反馈即时、成本低、可高频开口，适合日常操练；复杂表达与深度纠偏，可与真人外教互补。"
+      ],
+      [
+        "会不会刷分却还是不会真说？",
+        "咕噜口语的练习以任务型对话和真实情景为主，一切围绕开口练习设计，只有完成沟通目标才通关。"
+      ],
+      [
+        "麦克风和隐私安全吗？支持哪些设备？",
+        "录音仅用于练习与反馈，可在设置中管理权限与数据。支持 iOS、Android。"
+      ],
+      [
+        "企业 / 学校如何开通？",
+        "企业版支持席位管理、任务布置与学习数据看板，可通过企业版入口联系我们。"
+      ]
+    ],
+    "finalTitle": "自信开口，即刻开始",
+    "finalSub": "仅需5分钟，在咕噜口语完成你的第一段AI英语对话。",
+    "finalDownload": "免费下载APP",
+    "finalBusiness": "了解企业版",
+    "sceneCategories": {
+      "daily": {
+        "name": "日常交流",
+        "intents": [
+          {
+            "label": "寒暄与闲聊",
+            "title": "寒暄闲聊",
+            "fear": "怕寒暄两句就没词",
+            "ai": "Hey! Long time no see. How have you been?",
+            "goals": [
+              "回应寒暄",
+              "抛一个话题",
+              "自然收尾"
+            ],
+            "sentences": [
+              "Pretty good, just busy with a new project.",
+              "What about you? Anything exciting lately?"
+            ],
+            "vocab": [
+              "lately",
+              "pretty good",
+              "catch up"
+            ]
+          },
+          {
+            "label": "打电话办小事",
+            "title": "生活电话",
+            "fear": "怕电话里反应慢",
+            "ai": "Hello, this is Riverside Clinic. How can I help?",
+            "goals": [
+              "表明来意",
+              "约定时间",
+              "确认信息"
+            ],
+            "sentences": [
+              "I'd like to make an appointment for Friday.",
+              "Could you please repeat the address?"
+            ],
+            "vocab": [
+              "appointment",
+              "available",
+              "confirm"
+            ]
+          },
+          {
+            "label": "表达观点与不同意",
+            "title": "表达观点",
+            "fear": "怕不同意时显得冲",
+            "ai": "I think remote work kills teamwork. What do you think?",
+            "goals": [
+              "温和异议",
+              "给出理由",
+              "寻求共识"
+            ],
+            "sentences": [
+              "I see your point, but I have a different view.",
+              "Maybe a hybrid setup could work for both sides."
+            ],
+            "vocab": [
+              "however",
+              "on the other hand",
+              "compromise"
+            ]
+          },
+          {
+            "label": "点餐与社交邀请",
+            "title": "点餐 / 邀请",
+            "fear": "怕邀请被拒后不会接",
+            "ai": "Are you free this weekend?",
+            "goals": [
+              "发出邀请",
+              "谈妥时间地点",
+              "应对改期"
+            ],
+            "sentences": [
+              "Want to grab coffee on Saturday afternoon?",
+              "No worries if you're busy—maybe next week?"
+            ],
+            "vocab": [
+              "grab",
+              "available",
+              "reschedule"
+            ]
+          }
+        ]
+      },
+      "career": {
+        "name": "职场商务",
+        "intents": [
+          {
+            "label": "主持 / 推进英文会议",
+            "title": "项目进展会议主持",
+            "fear": "怕控场时接不上、议程推进不下去",
+            "ai": "Thanks everyone for joining. Shall we start with the agenda?",
+            "goals": [
+              "开场并确认议程",
+              "推动讨论不跑题",
+              "收口下一步与 owner"
+            ],
+            "sentences": [
+              "Let's kick off with a quick agenda review.",
+              "I'd like to bring us back to the main point."
+            ],
+            "vocab": [
+              "agenda",
+              "align",
+              "takeaway",
+              "owner"
+            ]
+          },
+          {
+            "label": "向领导汇报项目进展",
+            "title": "向上汇报项目进展",
+            "fear": "怕被英文追问进度与风险时卡壳",
+            "ai": "Come in. I see you have an update on the project.",
+            "goals": [
+              "主动汇报进度",
+              "说清完成度与结果",
+              "提出风险与调整计划"
+            ],
+            "sentences": [
+              "I'd like to give you a quick update on the campaign.",
+              "We're at 70% completion; one risk is the vendor delay."
+            ],
+            "vocab": [
+              "update",
+              "progress",
+              "risk",
+              "timeline"
+            ]
+          },
+          {
+            "label": "客户异议与需求澄清",
+            "title": "客户异议处理",
+            "fear": "怕客户一追问就慌、说不清方案价值",
+            "ai": "I'm not sure this pricing works for us. Can you clarify?",
+            "goals": [
+              "复述客户顾虑",
+              "澄清需求边界",
+              "给出可选方案"
+            ],
+            "sentences": [
+              "I hear your concern about the budget.",
+              "Would it help if we phased the rollout?"
+            ],
+            "vocab": [
+              "concern",
+              "clarify",
+              "trade-off",
+              "option"
+            ]
+          },
+          {
+            "label": "跨部门协调资源",
+            "title": "跨部门资源协调",
+            "fear": "怕协商时显得硬或说不明白诉求",
+            "ai": "Our team is at capacity this week. What do you need exactly?",
+            "goals": [
+              "说明诉求与截止",
+              "提出协作方式",
+              "确认双方承诺"
+            ],
+            "sentences": [
+              "We need two engineers by Friday to hit the launch.",
+              "Can we share ownership on the integration piece?"
+            ],
+            "vocab": [
+              "capacity",
+              "priority",
+              "handoff",
+              "dependency"
+            ]
+          }
+        ]
+      },
+      "exam": {
+        "name": "考试面试",
+        "intents": [
+          {
+            "label": "自我介绍（1 分钟版）",
+            "title": "英文面试 · 自我介绍",
+            "fear": "怕超时、没重点、结尾收不住",
+            "ai": "Thanks for coming in. Could you briefly introduce yourself?",
+            "goals": [
+              "30 秒背景",
+              "突出匹配经验",
+              "自然过渡到岗位兴趣"
+            ],
+            "sentences": [
+              "I'm a product manager with 5 years in B2B SaaS.",
+              "What draws me to this role is…"
+            ],
+            "vocab": [
+              "background",
+              "responsible for",
+              "impact"
+            ]
+          },
+          {
+            "label": "项目经历深挖",
+            "title": "项目经历深挖",
+            "fear": "怕细节被追问后逻辑断层",
+            "ai": "Tell me about a project you're most proud of.",
+            "goals": [
+              "情境-任务-行动-结果",
+              "量化结果",
+              "回应追问"
+            ],
+            "sentences": [
+              "The challenge was low activation in week one.",
+              "We improved retention by 18% in one quarter."
+            ],
+            "vocab": [
+              "challenge",
+              "metric",
+              "trade-off"
+            ]
+          },
+          {
+            "label": "考研复试自我介绍",
+            "title": "考研复试自我介绍",
+            "fear": "怕背稿感重、被打断后乱",
+            "ai": "Please introduce yourself in English.",
+            "goals": [
+              "学术背景",
+              "研究兴趣",
+              "为何报考"
+            ],
+            "sentences": [
+              "My research interest lies in human-AI interaction.",
+              "I hope to continue this work in your lab."
+            ],
+            "vocab": [
+              "undergraduate",
+              "thesis",
+              "motivation"
+            ]
+          },
+          {
+            "label": "行为面试 STAR 应答",
+            "title": "行为面试 STAR",
+            "fear": "怕故事散、没有结果闭环",
+            "ai": "Describe a time you handled disagreement in a team.",
+            "goals": [
+              "清晰 STAR",
+              "体现协作",
+              "总结可迁移经验"
+            ],
+            "sentences": [
+              "I scheduled a short alignment meeting with data.",
+              "We agreed on a shared success metric."
+            ],
+            "vocab": [
+              "conflict",
+              "align",
+              "outcome"
+            ]
+          }
+        ]
+      },
+      "travel": {
+        "name": "旅行出国",
+        "intents": [
+          {
+            "label": "机场值机与安检",
+            "title": "机场值机与沟通",
+            "fear": "怕窗口一问就不会答",
+            "ai": "Good morning. May I see your passport and booking?",
+            "goals": [
+              "递交证件",
+              "确认行李",
+              "询问登机口"
+            ],
+            "sentences": [
+              "I'd like to check in for flight CA981.",
+              "Is this bag within the weight limit?"
+            ],
+            "vocab": [
+              "boarding pass",
+              "baggage",
+              "gate"
+            ]
+          },
+          {
+            "label": "酒店入住 / 问题处理",
+            "title": "酒店入住与问题",
+            "fear": "怕房间有问题说不利索",
+            "ai": "Welcome. Do you have a reservation with us?",
+            "goals": [
+              "办理入住",
+              "说明问题",
+              "请求处理"
+            ],
+            "sentences": [
+              "I have a reservation under Wang.",
+              "The air conditioning isn't working. Could you help?"
+            ],
+            "vocab": [
+              "reservation",
+              "issue",
+              "maintenance"
+            ]
+          },
+          {
+            "label": "问路与交通",
+            "title": "问路与交通",
+            "fear": "怕听不懂对方指示",
+            "ai": "Need any help? You look a bit lost.",
+            "goals": [
+              "问方位",
+              "确认重复",
+              "道谢离开"
+            ],
+            "sentences": [
+              "Excuse me, how do I get to the subway station?",
+              "So I go straight and turn left at the lights?"
+            ],
+            "vocab": [
+              "straight",
+              "block",
+              "transfer"
+            ]
+          },
+          {
+            "label": "餐厅点餐与过敏说明",
+            "title": "餐厅点餐",
+            "fear": "怕过敏/忌口说不清",
+            "ai": "Are you ready to order?",
+            "goals": [
+              "点餐",
+              "说明忌口",
+              "确认做法"
+            ],
+            "sentences": [
+              "I'd like the grilled salmon, please.",
+              "I'm allergic to peanuts. Is this dish safe?"
+            ],
+            "vocab": [
+              "allergic",
+              "spicy",
+              "bill"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "about": {
+    "eyebrow": "关于火山创想 · ABOUT US",
+    "heroTitle1": "用 AI 的力量，",
+    "heroTitle2": "让每个人",
+    "heroTitleAccent": "自信开口",
+    "intro": "我们是火山创想，咕噜口语 SpeakGuru 背后的团队。我们持续探索人工智能与语言学习的结合，让英语口语练习更自然、更有温度。",
+    "cta": "认识咕噜口语 →",
+    "brandAlt": "咕噜口语品牌标志",
+    "brandTag": "有温度的 AI 口语伙伴",
+    "tags": [
+      "真实对话",
+      "场景练习",
+      "个性化反馈"
+    ],
+    "whoEyebrow": "我们是谁",
+    "whoTitle1": "专注 AI，",
+    "whoTitle2": "也专注每一次开口",
+    "p1": "杭州火山创想科技有限公司专注于人工智能在语言学习场景中的应用，以咕噜口语（SpeakGuru）为核心产品，为学习者提供 AI 英语口语练习体验。",
+    "p2": "咕噜口语由清华背景团队研发，从自然对话、沉浸式场景练习到发音纠正与表达优化，把 AI 技术融入日常学习，帮助用户从“知道怎么说”走向“真正说出来”。",
+    "p3": "我们相信，语言学习的价值在于沟通。让学习者愿意开口、喜欢开口，并在持续练习中积累信心，是我们打磨产品的出发点。",
+    "whatEyebrow": "我们在做什么",
+    "whatTitle": "把技术变成触手可及的学习体验",
+    "values": [
+      {
+        "number": "01",
+        "title": "让对话更自然",
+        "text": "围绕真实交流打磨 AI 对话体验，让练习从单向跟读走向有来有回的沟通，帮助学习者逐步建立开口的信心。"
+      },
+      {
+        "number": "02",
+        "title": "让学习更贴近生活",
+        "text": "把日常生活、职场沟通、旅行和考试面试融入口语练习，让学到的表达有机会在真实场景中用起来。"
+      },
+      {
+        "number": "03",
+        "title": "让进步有迹可循",
+        "text": "通过发音、语法与表达反馈，帮助学习者发现薄弱环节，让每一次练习都有方向，让持续开口成为习惯。"
+      }
+    ],
+    "joinEyebrow": "与我们同行",
+    "joinTitle": "让更多人，自信与世界对话",
+    "joinBody": "无论是个人练习，还是企业与院校的团队学习，我们希望让每一次英语沟通都更从容。",
+    "joinCta": "了解企业合作 →"
+  },
+  "business": {
+    "heroTitleSuffix": "企业版",
+    "heroH2a": "让口语训练",
+    "heroH2b": "可布置、可量化、可汇报",
+    "heroBody": "把真实业务场景、AI 口语练习与组织数据管理连接起来，让每一次开口都转化为团队能力。",
+    "trialCta": "免费开通试用",
+    "consultCta": "方案咨询 / 预约演示",
+    "proofUsers": "企业与院校信赖",
+    "proofSeats": "免费试用额度",
+    "proofSeatsNum": "30 席",
+    "proofService": "顾问陪伴落地",
+    "proofServiceLabel": "全流程",
+    "dashAlt": "咕噜口语企业学习数据看板",
+    "metricComplete": "本月任务完成率",
+    "metricSpeak": "团队开口时长",
+    "trustAria": "客户案例",
+    "trustTitle": "深受客户信赖",
+    "trustSub": "已服务 1000+ 企业与院校，陪伴不同行业的团队持续提升英语沟通能力。",
+    "platformTitle": "管理端与学员端一体",
+    "platformSub": "管理员布置任务、看数据；学员在熟悉的 APP 里练习，数据自动回传。",
+    "adminTitle": "管理员后台",
+    "learnerTitle": "学员端",
+    "adminAlt": "企业管理员后台",
+    "learnerAlt": "企业学员端",
+    "adminFeatures": [
+      "支持自定义组织架构、自定义角色权限（超管、普通管理员、领导等）",
+      "支持批量导入成员、批量分配席位",
+      "支持分配课程任务、定制打卡规则、配置排行榜",
+      "清晰的数据看板，可一键导出数据"
+    ],
+    "learnerFeatures": [
+      "账号数据与个人版 APP 同步",
+      "随时查看学习排行榜",
+      "学习数据自动回传企业后台",
+      "接收任务、练习提醒"
+    ],
+    "outcomesTitle": "每一分投入，都能形成清晰报告",
+    "outcomesSub": "不只统计登录次数，更关注有效练习、任务执行和真实能力变化。",
+    "outcomes": [
+      {
+        "title": "使用时长",
+        "description": "人均与团队练习时长可追踪，真实投入一目了然。",
+        "stat": "练习投入"
+      },
+      {
+        "title": "打卡完成率",
+        "description": "任务下达后的完成进度实时更新，及时跟进异常情况。",
+        "stat": "执行过程"
+      },
+      {
+        "title": "能力变化趋势",
+        "description": "发音、流利度、词汇与表达画像随练习动态更新。",
+        "stat": "学习效果"
+      }
+    ],
+    "serviceTitle": "从试用到复盘，企业顾问全程协助",
+    "serviceSub": "以真实业务目标为起点，不做“一发账号就结束”的培训项目。",
+    "serviceSteps": [
+      [
+        "01",
+        "需求诊断",
+        "了解行业、岗位、人员规模与当前口语痛点，明确项目目标。"
+      ],
+      [
+        "02",
+        "试用配置",
+        "开通 30 个试用席位，配置组织、课程任务和打卡规则。"
+      ],
+      [
+        "03",
+        "正式实施",
+        "完成成员导入与启动宣导，顾问持续跟踪任务执行情况。"
+      ],
+      [
+        "04",
+        "数据复盘",
+        "输出团队练习与能力报告，针对薄弱环节优化下一阶段方案。"
+      ]
+    ],
+    "faqTitle": "采购前，你可能还想了解",
+    "faqSub": "如果没有找到答案，企业顾问会根据你的团队情况提供一对一说明。",
+    "faqContact": "联系企业顾问",
+    "faqs": [
+      [
+        "我们的行业比较小众，有没有对应的学习内容？",
+        "有。咕噜口语按国民经济行业分类为各行业定制 AI 英语课程，覆盖数万种行业高频场景，也支持按岗位和业务目标配置专属内容。"
+      ],
+      [
+        "AI 反馈准吗？和真人外教相比怎样？",
+        "AI 反馈即时、成本低、可高频开口，适合日常操练与任务型训练；复杂表达、深度纠偏与陪伴式教学，可与真人外教课互补使用。"
+      ],
+      [
+        "能否布置任务、定制打卡并查看学习统计？",
+        "可以。企业管理后台支持组织与成员管理、课程任务、打卡规则、学习排行和数据报表，过程与结果均可量化、可汇报。"
+      ],
+      [
+        "员工能否互相看到学习排名？",
+        "管理员可开启并配置学习排行榜，并选择是否同步到学员 APP，帮助团队形成持续学习的正向氛围。"
+      ],
+      [
+        "员工离职后，账号和席位怎么办？",
+        "企业采购的是会员席位，权限与席位绑定而非绑定个人账号。管理员可随时回收席位并重新分配。"
+      ],
+      [
+        "怎么下单采购？能否开发票？",
+        "支持开具增值税专用发票与普通发票。合同、对公付款和下单流程由企业顾问一对一协助。"
+      ]
+    ],
+    "finalTitle": "一周内，看到第一份团队练习报告",
+    "finalSub": "可免费试用 30 个席位，无需复杂部署。",
+    "finalTrial": "免费开通试用",
+    "finalDemo": "预约方案演示",
+    "modalTrialTitle": "免费开通企业试用",
+    "modalConsultTitle": "预约企业方案演示",
+    "modalTrialBody": "扫码联系企业顾问，免费开通 30 个试用席位。",
+    "modalConsultBody": "扫码添加企业顾问，获取适合你团队的专属方案。",
+    "modalQrAlt": "联系企业顾问二维码",
+    "modalHint": "工作日 9:00–18:00，顾问将在 1 个工作日内联系你"
+  },
+  "news": {
+    "breadcrumb": "面包屑",
+    "home": "首页",
+    "news": "资讯",
+    "article": "正文",
+    "heroTitleBefore": "从读懂，到",
+    "heroTitleAccent": "自信开口。",
+    "heroSub": "探索英语学习方法、真实交流场景与 AI 口语新知。",
+    "heroSub2": "让好方法，成为每一天的小进步。",
+    "heroMeta": "英语学习 · 实用指南 · 产品洞察",
+    "latest": "最新资讯",
+    "pageTitle": "资讯 · 第 {page} 页",
+    "count": "{total} 篇内容，陪你持续进步",
+    "minutes": "{n} 分钟阅读",
+    "emptyTitle": "好内容，正在准备中",
+    "emptyBody": "关于英语学习与自信表达的新分享，即将与你见面。",
+    "emptyCta": "先去了解咕噜口语 →",
+    "prev": "← 上一页",
+    "next": "下一页 →",
+    "pagination": "文章分页",
+    "bottomTitle": "读到的好方法，开口试一试。",
+    "bottomSub": "和咕噜口语一起，把学习变成真实的表达。",
+    "bottomCta": "开始练习 →",
+    "chineseNotice": "文章正文目前仅提供中文版本。",
+    "back": "← 返回资讯",
+    "updated": "更新于",
+    "endNote": "把方法，变成下一次开口的底气。",
+    "exploreMore": "继续探索资讯 →",
+    "sideTitle1": "学到的，",
+    "sideTitle2": "开口就用。",
+    "sideBody": "从真实场景出发，和你的 AI 英语教练练习自然表达。",
+    "sideCta": "体验咕噜口语 ↗",
+    "related": "继续阅读",
+    "dateFallback": "日期未提供",
+    "errorTitle": "资讯暂时无法加载",
+    "errorBody": "文章服务暂时不可用，请稍后重试。",
+    "errorRetry": "重新加载",
+    "readAria": "阅读全文：{title}"
+  }
+}
