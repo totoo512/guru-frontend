@@ -41,7 +41,10 @@ export default function SiteFooter({ home = false }: { home?: boolean }) {
             </div>
           </div>
         </div>
-        <div className="foot-meta">{tBrand("company")}</div>
+        <div className="foot-meta">
+          <div>{tBrand("company")}</div>
+          <a className="foot-meta-beian" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">京ICP备2023009050号-4</a>
+        </div>
       </div>
     </footer>
   );
