@@ -8,7 +8,9 @@
     "start": "node dist/server.js",
     "lint": "next lint",
     "test:articles": "node --test tests/article-html.test.cjs",
-    "test:article-api": "node --test checks/articles-api.test.cjs"
+    "test:article-api": "node --test checks/articles-api.test.cjs",
+    "start:prod": "bash scripts/start-prod.sh",
+    "deploy:package": "bash scripts/deploy-build.sh"
   },
   "dependencies": {
     "@ant-design/icons": "^5.5.1",

@@ -8,5 +8,6 @@ out/
 .idea
 tests
 dist/
+release/
 
 .next-dev/
