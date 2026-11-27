@@ -9,7 +9,7 @@ export default function ArticleList({ articles, total, page = 1 }: { articles: A
   const locale = useLocale();
   const totalPages = Math.max(1, Math.ceil(total / ARTICLES_PER_PAGE));
   const pageNumbers = [...new Set([1, page - 1, page, page + 1, totalPages])].filter((p) => p >= 1 && p <= totalPages).sort((a, b) => a - b);
-  const numberLocale = locale === "en" ? "en-US" : "zh-CN";
+  const numberLocale = "en-US";
 
   return (
     <>
@@ -18,7 +18,6 @@ export default function ArticleList({ articles, total, page = 1 }: { articles: A
         <h1>{t("heroTitleBefore")}<span>{t("heroTitleAccent")}</span></h1>
         <p>{t("heroSub")}<br className="news-desktop-break" />{t("heroSub2")}</p>
         <div className="news-hero-meta"><span className="news-live-dot" />{t("heroMeta")}</div>
-        {locale === "en" && <p className="news-locale-note muted">{t("chineseNotice")}</p>}
       </div></section>
       <section className="news-feed wrap" aria-labelledby="news-feed-title">
         <div className="news-feed-heading">

@@ -47,9 +47,7 @@
     "service": "Service",
     "businessBadge": "Business",
     "drawerTitle": "SpeakGuru Business",
-    "freeTrialOpen": "Start free trial",
-    "langZh": "中文",
-    "langEn": "EN"
+    "freeTrialOpen": "Start free trial"
   },
   "theme": {
     "colorTitle": "Theme color",

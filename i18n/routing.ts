@@ -1,8 +1,9 @@
 import { defineRouting } from "next-intl/routing";
 
+/** Pure English site: single locale, no URL prefix. */
 export const routing = defineRouting({
-  locales: ["zh", "en"],
-  defaultLocale: "zh",
+  locales: ["en"],
+  defaultLocale: "en",
   localePrefix: "as-needed",
   localeDetection: false,
 });

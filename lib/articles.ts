@@ -82,7 +82,7 @@ export const getArticle = cache(async (id: string): Promise<Article | undefined>
   return article;
 });
 
-export function formatArticleDate(iso: string, locale = "zh") {
+export function formatArticleDate(iso: string, locale = "en") {
   const intlLocale = locale === "en" ? "en-US" : "zh-CN";
   if (!iso) return locale === "en" ? "Date unavailable" : "日期未提供";
   return new Intl.DateTimeFormat(intlLocale, { year: "numeric", month: "long", day: "numeric", timeZone: "Asia/Shanghai" }).format(new Date(iso));

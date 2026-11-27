@@ -1,12 +1,11 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { useLocale, useTranslations } from "next-intl";
+import { useTranslations } from "next-intl";
 import { Popover } from "antd";
 import { MoonOutlined, SunOutlined } from "@ant-design/icons";
 import { Link, usePathname } from "@/i18n/navigation";
-import LanguageSwitcher from "@/components/LanguageSwitcher";
-import { assetsFor } from "@/lib/paths";
+import { ASSETS } from "@/lib/paths";
 import type { useSiteTheme } from "@/lib/useSiteTheme";
 
 type SiteHeaderProps = {
@@ -24,7 +23,7 @@ export default function SiteHeader({
 }: SiteHeaderProps) {
   const t = useTranslations("nav");
   const tBrand = useTranslations("brand");
-  const A = assetsFor(useLocale());
+  const A = ASSETS;
   const [menuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
   const { mode, changeMode, themePanel } = theme;
@@ -125,14 +124,12 @@ export default function SiteHeader({
           </ul>
 
           <div className="nav-actions nav-actions--panel">
-            <LanguageSwitcher />
             <Link className="btn" href={secondaryHref} onClick={closeMenu}>{secondaryLabel}</Link>
             <button type="button" className="btn btn-primary" onClick={runPrimary}>{panelPrimaryLabel}</button>
           </div>
         </nav>
 
         <div className="nav-actions nav-actions--bar">
-          <LanguageSwitcher className="lang-switch--bar" />
           <div className="theme-switch">
             <Popover content={themePanel} trigger="click" placement="bottomRight" arrow={false} rootClassName="theme-popover">
               <button type="button" className="theme-btn" aria-label={t("switchTheme")}><span className="theme-dot" /></button>

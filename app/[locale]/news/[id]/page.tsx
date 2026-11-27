@@ -52,7 +52,6 @@ export default async function ArticlePage({ params }: Props) {
         <nav className="news-breadcrumb" aria-label={t("breadcrumb")}>
           <Link href="/">{t("home")}</Link><span>/</span><Link href="/news">{t("news")}</Link><span>/</span><span>{t("article")}</span>
         </nav>
-        {locale === "en" && <p className="news-locale-note muted">{t("chineseNotice")}</p>}
         <div className="news-detail-grid">
           <article className="news-article">
             <header className="news-article-header">
