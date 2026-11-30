@@ -42,7 +42,11 @@ export default function SiteFooter({ home = false }: { home?: boolean }) {
           </div>
         </div>
         <div className="foot-meta">
-          <div>{tBrand("company")}</div>
+          <div className="foot-meta-company">
+            <span>© {new Date().getFullYear()} {tBrand("name")}</span>
+            <span>{tBrand("company")}</span>
+            <a href="mailto:company@huoideas.com">company@huoideas.com</a>
+          </div>
           <a className="foot-meta-beian" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">京ICP备2023009050号-4</a>
         </div>
       </div>
