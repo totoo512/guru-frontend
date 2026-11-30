@@ -24,7 +24,7 @@ function respond(data, code = "SUCCESS") { return new Response(JSON.stringify({ 
 
 test("fetches only the requested page, uses total and sanitizes upstream HTML", async () => {
   global.fetch = async (url, options) => {
-    assert.equal(url, "https://test-enginev2.huoideas.com/api/v1/public/seo/articles?pageNum=2&pageSize=9");
+    assert.equal(url, "https://test-enginev2.huoideas.com/api/v1/public/seo/articles?pageNum=2&pageSize=9&locale=zh");
     assert.equal(options.cache, "no-store");
     assert.ok(options.signal);
     return respond({ total: 123, list: [fixture] });
@@ -73,7 +73,7 @@ test("reads configured backend base URL at runtime and removes trailing slash", 
   process.env.ARTICLE_API_BASE_URL = "http://backend.test/api/v1/public/seo/articles/";
   try {
     global.fetch = async (url) => {
-      assert.equal(url, "http://backend.test/api/v1/public/seo/articles/42");
+      assert.equal(url, "http://backend.test/api/v1/public/seo/articles/42?locale=zh");
       return respond(fixture);
     };
     assert.equal((await getArticle("42")).slug, "42");
