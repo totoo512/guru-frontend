@@ -616,6 +616,7 @@
 @media(prefers-reduced-motion:reduce){.hero-brand,.hero-title-accent,.hero-copy,.guru-visual-card,.guru-orbit,.guru-bubble{animation:none}}
 
 .foot-meta{gap:12px;padding-top:30px;font-size:14px}
+.foot-meta-records{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px}
 .foot-meta-company{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 0}
 .foot-meta-company>*+*::before{content:"·";display:inline-block;margin:0 18px;color:var(--text-4)}
 .site-footer .foot-meta a{font-size:inherit;color:inherit}

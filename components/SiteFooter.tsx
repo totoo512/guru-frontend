@@ -47,7 +47,10 @@ export default function SiteFooter({ home = false }: { home?: boolean }) {
             <span>{tBrand("company")}</span>
             <a href="mailto:company@huoideas.com">company@huoideas.com</a>
           </div>
-          <a className="foot-meta-beian" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">京ICP备2023009050号-4</a>
+          <div className="foot-meta-records">
+            <a className="foot-meta-beian" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">京ICP备2023009050号-4</a>
+            <a className="foot-meta-beian" href="https://beian.mps.gov.cn/#/query/webSearch?code=11010502056767" target="_blank" rel="noopener noreferrer">京公网安备11010502056767号</a>
+          </div>
         </div>
       </div>
     </footer>
