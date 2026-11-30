@@ -3,6 +3,7 @@ import { articleHtml, plainText } from "./article-html";
 
 export const ARTICLES_PER_PAGE = 9;
 export const SITEMAP_PAGE_SIZE = 100;
+export const ARTICLE_LOCALE = "en";
 export const articleListPath = (page: number) => page === 1 ? "/news" : `/news/page/${page}`;
 const DEFAULT_ARTICLE_API = "https://test-enginev2.huoideas.com/api/v1/public/seo/articles";
 
@@ -65,7 +66,7 @@ async function requestArticleApi(path: string, cacheSeconds: number, allowNotFou
 // React cache only deduplicates within a render; visitor requests always fetch fresh content.
 export const getArticlePage = cache(async (page = 1, pageSize = ARTICLES_PER_PAGE, cacheSeconds = 0): Promise<ArticlePage> => {
   if (!Number.isSafeInteger(page) || page < 1 || !Number.isSafeInteger(pageSize) || pageSize < 1) throw new Error("文章分页参数无效");
-  const value = await requestArticleApi(`?pageNum=${page}&pageSize=${pageSize}`, cacheSeconds);
+  const value = await requestArticleApi(`?pageNum=${page}&pageSize=${pageSize}&locale=${ARTICLE_LOCALE}`, cacheSeconds);
   if (!value || typeof value !== "object") throw new Error("文章列表接口格式异常");
   const data = value as Record<string, unknown>;
   const total = data.total;
@@ -75,7 +76,7 @@ export const getArticlePage = cache(async (page = 1, pageSize = ARTICLES_PER_PAG
 
 export const getArticle = cache(async (id: string): Promise<Article | undefined> => {
   if (!/^[1-9]\d*$/.test(id)) return undefined;
-  const value = await requestArticleApi(`/${encodeURIComponent(id)}`, 0, true);
+  const value = await requestArticleApi(`/${encodeURIComponent(id)}?locale=${ARTICLE_LOCALE}`, 0, true);
   if (value == null) return undefined;
   const article = normalizeArticle(value);
   if (article.slug !== id) throw new Error("文章详情接口返回的 ID 不匹配");

@@ -4,8 +4,8 @@
 
 数据源为 `speakguru-engine-v2--backend` 的公开文章接口，读取该后端 `spring.datasource` 数据库中的 `app_seo_article` 表：
 
-- 分页：`GET /api/v1/public/seo/articles?pageNum=1&pageSize=9`
-- 详情：`GET /api/v1/public/seo/articles/14027`
+- 分页：`GET /api/v1/public/seo/articles?pageNum=1&pageSize=9&locale=en`
+- 详情：`GET /api/v1/public/seo/articles/14027?locale=en`
 - 响应业务状态为 `code: "SUCCESS"`；列表包含 `data.list` 和 `data.total`，按 ID 倒序。
 
 Next.js 服务端通过 `ARTICLE_API_BASE_URL` 配置文章接口根地址，未设置时默认使用 `https://test-enginev2.huoideas.com/api/v1/public/seo/articles`。该变量仅供服务端使用，修改后重启 Node 进程生效，无需重新构建。
