@@ -5,7 +5,7 @@
 数据源为 `speakguru-engine-v2--backend` 的公开文章接口，读取该后端 `spring.datasource` 数据库中的 `app_seo_article` 表：
 
 - 分页：`GET /api/v1/public/seo/articles?pageNum=1&pageSize=9&locale=zh`
-- 详情：`GET /api/v1/public/seo/articles/14027?locale=zh`
+- 详情：`GET /api/v1/public/seo/articles/{slug}?locale=zh`（支持数字 ID 与自定义小写短横线 slug，如 `14027` 或 `how-to-improve-english-speaking`）
 - 响应业务状态为 `code: "SUCCESS"`；列表包含 `data.list` 和 `data.total`，按 ID 倒序。
 
 Next.js 服务端通过 `ARTICLE_API_BASE_URL` 配置文章接口根地址，未设置时默认使用 `https://test-enginev2.huoideas.com/api/v1/public/seo/articles`。该变量仅供服务端使用，修改后重启 Node 进程生效，无需重新构建。
@@ -13,7 +13,7 @@ Next.js 服务端通过 `ARTICLE_API_BASE_URL` 配置文章接口根地址，未
 文章由迁移后的后端自动或手动生成入库；历史文章如需继续展示，需导入该表并保留原 ID。
 文章读取接口无需登录，生成入口仍要求管理员身份。本前端不提供写入接口或后台登录，也不存储本地文章副本。
 
-列表显示接口返回的总篇数，并按接口分页。详情使用单篇接口，不依赖文章处于列表的哪一页。网址继续保留 `/news/14027`，列表分页为 `/news/page/2`。
+列表显示接口返回的总篇数，并按接口分页。详情使用单篇接口，不依赖文章处于列表的哪一页。中文官网默认使用数字 ID（如 `/news/14027`），英文官网默认使用小写短横线单词 slug（最多 7 个单词，如 `/news/how-to-improve-english-speaking`），中英文均支持在后台自定义修改；列表分页为 `/news/page/2`。
 
 ## 新增、更新与删除
 

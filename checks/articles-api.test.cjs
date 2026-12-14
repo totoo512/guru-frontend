@@ -51,11 +51,31 @@ test("distinguishes missing articles from upstream failures", async () => {
   global.fetch = async () => respond(null, 500);
   await assert.rejects(getArticle("42"), /失败状态/);
 });
-test("rejects invalid IDs before fetching and mismatched detail IDs", async () => {
+test("rejects invalid slugs before fetching and mismatched detail slugs", async () => {
   global.fetch = async () => { throw new Error("must not fetch"); };
-  assert.equal(await getArticle("../oops"), undefined);
+  for (const invalid of ["../oops", "Upper-Case", "bad_slug", "a--b", "page"]) {
+    assert.equal(await getArticle(invalid), undefined);
+  }
   global.fetch = async () => respond({ ...fixture, id: 43 });
-  await assert.rejects(getArticle("42"), /ID 不匹配/);
+  await assert.rejects(getArticle("42"), /链接标识不匹配/);
+  global.fetch = async () => respond({ ...fixture, id: 42, slug: "other-slug" });
+  await assert.rejects(getArticle("custom-slug"), /链接标识不匹配/);
+});
+
+test("supports custom hyphenated word slugs in list and detail", async () => {
+  const custom = { ...fixture, id: 42, slug: "how-to-practice-english-speaking" };
+  global.fetch = async (url) => {
+    assert.equal(url, "https://test-enginev2.huoideas.com/api/v1/public/seo/articles?pageNum=1&pageSize=9&locale=zh");
+    return respond({ total: 1, list: [custom] });
+  };
+  const page = await getArticlePage(1);
+  assert.equal(page.articles[0].slug, "how-to-practice-english-speaking");
+
+  global.fetch = async (url) => {
+    assert.equal(url, "https://test-enginev2.huoideas.com/api/v1/public/seo/articles/how-to-practice-english-speaking?locale=zh");
+    return respond(custom);
+  };
+  assert.equal((await getArticle("how-to-practice-english-speaking")).slug, "how-to-practice-english-speaking");
 });
 test("keeps sitemap caching separate and rejects malformed lists", async () => {
   global.fetch = async (_, options) => {
