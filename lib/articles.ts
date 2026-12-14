@@ -6,6 +6,11 @@ export const SITEMAP_PAGE_SIZE = 100;
 export const ARTICLE_LOCALE = "en";
 export const articleListPath = (page: number) => page === 1 ? "/news" : `/news/page/${page}`;
 const DEFAULT_ARTICLE_API = "https://test-enginev2.huoideas.com/api/v1/public/seo/articles";
+const VALID_SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+function isValidSlug(value: string): boolean {
+  return value.length > 0 && value.length <= 200 && value !== "page" && VALID_SLUG.test(value);
+}
 
 export interface Article {
   slug: string;
@@ -32,9 +37,9 @@ function dateValue(value: unknown): string {
 function normalizeArticle(value: unknown): Article {
   if (!value || typeof value !== "object") throw new Error("文章接口返回了无效文章");
   const data = value as Record<string, unknown>;
-  const slug = String(data.id ?? "");
+  const slug = typeof data.slug === "string" && data.slug.trim() ? data.slug.trim() : String(data.id ?? "").trim();
   const title = plainText(String(data.title ?? ""));
-  if (!/^[1-9]\d*$/.test(slug) || !title || typeof data.content !== "string") throw new Error("文章接口缺少 ID、标题或正文");
+  if (!isValidSlug(slug) || !title || typeof data.content !== "string") throw new Error("文章接口缺少链接标识、标题或正文");
   const html = articleHtml(data.content);
   const text = plainText(html);
   const publishedAt = typeof data.publishAt === "number" && Number.isSafeInteger(data.publishAt) && data.publishAt > 0 && data.publishAt <= 253402271999999
@@ -74,12 +79,12 @@ export const getArticlePage = cache(async (page = 1, pageSize = ARTICLES_PER_PAG
   return { articles: data.list.map(normalizeArticle), total };
 });
 
-export const getArticle = cache(async (id: string): Promise<Article | undefined> => {
-  if (!/^[1-9]\d*$/.test(id)) return undefined;
-  const value = await requestArticleApi(`/${encodeURIComponent(id)}?locale=${ARTICLE_LOCALE}`, 0, true);
+export const getArticle = cache(async (slug: string): Promise<Article | undefined> => {
+  if (!isValidSlug(slug)) return undefined;
+  const value = await requestArticleApi(`/${encodeURIComponent(slug)}?locale=${ARTICLE_LOCALE}`, 0, true);
   if (value == null) return undefined;
   const article = normalizeArticle(value);
-  if (article.slug !== id) throw new Error("文章详情接口返回的 ID 不匹配");
+  if (article.slug !== slug) throw new Error("文章详情接口返回的链接标识不匹配");
   return article;
 });
 
